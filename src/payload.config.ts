@@ -31,7 +31,8 @@ export default buildConfig({
   }),
   sharp,
   plugins: [],
-  cors: ['http://localhost:3000', 'https://payload-frontend.vercel.app'], // frontend URL
+  cors: '*',
+  // cors: ['http://localhost:3000', 'https://payload-frontend.vercel.app'], // frontend URL
 
 })
 
